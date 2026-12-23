@@ -54,6 +54,10 @@ Source: Ministry of Heavy Industries, Government of India.
 8. Developed an exploratory infrastructure-pressure classification.
 9. Created a Power BI dashboard to communicate the findings.
 
+## Power BI Dashboard
+
+![EV Adoption India Dashboard](04_Visual_Outputs/ev_adoption_dashboard.png)
+
 ## Key Analytical Findings
 
 - Uttar Pradesh recorded the highest cumulative EV registrations in the dataset.
