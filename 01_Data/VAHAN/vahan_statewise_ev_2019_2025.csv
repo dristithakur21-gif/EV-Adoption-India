@@ -1,0 +1,38 @@
+"Fuel (ELECTRIC(BOV)), Category Group (Ambulance/Hearses, Bus, Construction Equipment Vehicle, Goods Vehicle, Tractor, Public Service Vehicle, Special Category Vehicles, Trailer, Four Wheeler, Three Wheeler, Two Wheeler), Class (Adapted Vehicle, Agricultural Tractor, Ambulance, Animal Ambulance, Armoured/Specialised Vehicle, Articulated Vehicle, Auxiliary Trailer, Breakdown Van, Bulldozer, Bus, Camper Van / Trailer, Camper Van / Trailer (Private Use), Cash Van, Construction Equipment Vehicle, Construction Equipment Vehicle (Commercial), Crane Mounted Vehicle, Dumper, Earth Moving Equipment, Educational Institution Bus, Excavator (Commercial), Excavator (NT), Fire Fighting Vehicle, Fire Tenders, Fork Lift, Goods Carrier, Harvester, Hearses, Library Van, Luxury Cab, M-Cycle/Scooter, M-Cycle/Scooter-With Side Car, Maxi Cab, Mobile Canteen, Mobile Clinic, Mobile Workshop, Modular Hydraulic Trailer, Moped, Motor Cab, Motor Car, Motor Caravan, Motor Cycle/Scooter-SideCar(T), Motor Cycle/Scooter-Used For Hire, Motor Cycle/Scooter-With Trailer, Motorised Cycle (CC 25cc), Omni Bus, Omni Bus (Private Use), Power Tiller, Power Tiller (Commercial), Private Service Vehicle, Private Service Vehicle (Individual Use), Puller Tractor, Quadricycle (Commercial), Quadricycle (Private), Recovery Vehicle, Road Roller, School Bus, Semi-Trailer (Commercial), Snorked Ladders, Three Wheeler (Goods), Three Wheeler (Passenger), Three Wheeler (Personal), Tow Truck, Tower Wagon, Tractor (Commercial), Tractor-Trolley(Commercial), Trailer (Agricultural), Trailer (Commercial), Trailer For Personal Use, Tree Trimming Vehicle, Vehicle Fitted With Compressor, Vehicle Fitted With Generator, Vehicle Fitted With Rig, Vintage Motor Vehicle, X-Ray Van, e-Rickshaw with Cart (G), e-Rickshaw(P)), EV Type (ELECTRIC(BOV), PURE EV) Wise State Wise and Calendar Year Data for AN, AP, AR, AS, BR, CH, CG, DL, GA, GJ, HR, HP, JK, JH, KA, KL, LA, LD, MP, MH, MN, ML, MZ, NL, OR, PY, PB, RJ, SK, TN, TG, TR, DD, UP, UK, WB (2019-2025)"\n\nState,2019,2020,2021,2022,2023,2024,2025,Total
+Andaman & Nicobar Island,2,36,92,23,26,46,27,252
+Andhra Pradesh,2155,1650,9681,29358,32875,41886,10905,128510
+Arunachal Pradesh,1,4,2,2,18,37,25,89
+Assam,10859,8357,15633,40697,60787,62330,49454,248117
+Bihar,12380,12446,23082,55755,88223,97524,64371,353781
+Chandigarh,508,369,729,2721,6387,5219,1938,17871
+Chhattisgarh,2744,1489,4216,22361,38244,33159,10840,113053
+Delhi,23221,12370,25792,62220,73701,67930,42514,307748
+Goa,42,82,1100,5688,9488,9026,2947,28373
+Gujarat,947,1124,9761,68994,88611,50005,9238,228680
+Haryana,5108,2980,8664,25832,30604,31285,13941,118414
+Himachal Pradesh,54,181,326,1016,1145,1369,575,4666
+Jammu and Kashmir,75,74,1147,4690,9751,11639,6040,33416
+Jharkhand,1932,1516,3740,13682,21124,20917,16191,79102
+Karnataka,6147,9682,33274,95758,152733,128486,48234,474314
+Kerala,532,1377,8739,39650,75829,60355,22444,208926
+Ladakh,1,0,6,40,28,18,0,93
+Lakshadweep,1,7,5,2,9,14,15,53
+Madhya Pradesh,3684,3362,10448,36820,67982,63670,30671,216637
+Maharashtra,7322,7121,29902,135962,194135,154955,32833,562230
+Manipur,251,102,114,341,399,406,470,2083
+Meghalaya,13,3,5,41,115,781,610,1568
+Mizoram,1,1,1,36,168,512,584,1303
+Nagaland,32,12,2,3,6,9,1,65
+Odisha,1160,903,5626,28444,44542,46824,10088,137587
+Puducherry,81,89,406,1483,2637,3191,722,8609
+Punjab,961,832,4650,14056,25762,32208,11963,90432
+Rajasthan,6635,5616,23480,78299,93819,73843,25594,307286
+Sikkim,0,0,0,0,0,7,2,9
+Tamil Nadu,3460,5697,30047,67027,90250,97238,33326,327045
+Telangana,1031,1320,9641,34543,50341,75644,83693,256213
+Tripura,1459,3419,2432,4177,6311,9248,5264,32310
+UT of DNH and DD,19,24,28,142,160,263,77,713
+Uttar Pradesh,55739,31247,66688,162878,278287,302696,193776,1091311
+Uttarakhand,5817,2393,5320,15560,16801,15375,7352,68618
+West Bengal,13533,10079,6407,11144,21430,34922,54344,151859
+Total,167907,125964,341186,1059445,1582728,1533037,791069,5601336
